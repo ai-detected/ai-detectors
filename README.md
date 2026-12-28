@@ -40,6 +40,7 @@ For the best content/text detectors, check out our other repository here (https:
 - [R](#r)
 - [S](#s)
 - [T](#t)
+- [V](#v)
 - [W](#w)
 
 ### A
@@ -97,6 +98,10 @@ For the best content/text detectors, check out our other repository here (https:
 
 - [TrueBees](https://truebees.eu/site/) - **I** - A tool detect and block AI-generated fake profile pictures on social media.
 - [TrueMedia](https://www.truemedia.org/) - **A;I;V** - A free tool to detect deepfakes for journalists.
+
+### V
+
+- [VidTidy](https://vidtidy.cn) - **I;V** - AI image/video authenticity check (trace-based reference only, not proof of authenticity); part of a 13-tool video cleanup suite, freemium with 50 free credits on signup.
 
 ### W
 - [WasItAI](https://wasitai.com/) - **I** - A cost-effective AI image detector with API support.
